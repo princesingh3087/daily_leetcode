@@ -76,6 +76,7 @@
 | [0219-contains-duplicate-ii](https://github.com/princesingh3087/daily_leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/princesingh3087/daily_leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0704-binary-search](https://github.com/princesingh3087/daily_leetcode/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/princesingh3087/daily_leetcode/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/princesingh3087/daily_leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/princesingh3087/daily_leetcode/tree/master/0986-interval-list-intersections) |
 | [1480-running-sum-of-1d-array](https://github.com/princesingh3087/daily_leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -204,6 +205,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/princesingh3087/daily_leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/princesingh3087/daily_leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0704-binary-search](https://github.com/princesingh3087/daily_leetcode/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/princesingh3087/daily_leetcode/tree/master/0875-koko-eating-bananas) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/princesingh3087/daily_leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Two Pointers
 |  |
