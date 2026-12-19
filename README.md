@@ -36,6 +36,7 @@
 | [0189-rotate-array](https://github.com/princesingh3087/daily_leetcode/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/princesingh3087/daily_leetcode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/princesingh3087/daily_leetcode/tree/master/0877-stone-game) |
+| [0973-k-closest-points-to-origin](https://github.com/princesingh3087/daily_leetcode/tree/master/0973-k-closest-points-to-origin) |
 ## Recursion
 |  |
 | ------- |
@@ -88,6 +89,7 @@
 | [0704-binary-search](https://github.com/princesingh3087/daily_leetcode/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/princesingh3087/daily_leetcode/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/princesingh3087/daily_leetcode/tree/master/0877-stone-game) |
+| [0973-k-closest-points-to-origin](https://github.com/princesingh3087/daily_leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/princesingh3087/daily_leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/princesingh3087/daily_leetcode/tree/master/0986-interval-list-intersections) |
 | [1480-running-sum-of-1d-array](https://github.com/princesingh3087/daily_leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -245,6 +247,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/princesingh3087/daily_leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/princesingh3087/daily_leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/princesingh3087/daily_leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/princesingh3087/daily_leetcode/tree/master/0973-k-closest-points-to-origin) |
 ## Sorting
 |  |
 | ------- |
@@ -254,6 +257,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/princesingh3087/daily_leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/princesingh3087/daily_leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/princesingh3087/daily_leetcode/tree/master/0692-top-k-frequent-words) |
+| [0973-k-closest-points-to-origin](https://github.com/princesingh3087/daily_leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/princesingh3087/daily_leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/princesingh3087/daily_leetcode/tree/master/1552-magnetic-force-between-two-balls) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/princesingh3087/daily_leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -303,11 +307,13 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/princesingh3087/daily_leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/princesingh3087/daily_leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/princesingh3087/daily_leetcode/tree/master/0692-top-k-frequent-words) |
+| [0973-k-closest-points-to-origin](https://github.com/princesingh3087/daily_leetcode/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/princesingh3087/daily_leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/princesingh3087/daily_leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/princesingh3087/daily_leetcode/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -334,4 +340,12 @@
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/princesingh3087/daily_leetcode/tree/master/0877-stone-game) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/princesingh3087/daily_leetcode/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/princesingh3087/daily_leetcode/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
