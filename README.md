@@ -99,6 +99,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/princesingh3087/daily_leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/princesingh3087/daily_leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1552-magnetic-force-between-two-balls](https://github.com/princesingh3087/daily_leetcode/tree/master/1552-magnetic-force-between-two-balls) |
+| [1833-maximum-ice-cream-bars](https://github.com/princesingh3087/daily_leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [2104-sum-of-subarray-ranges](https://github.com/princesingh3087/daily_leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/princesingh3087/daily_leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Stack
@@ -266,6 +267,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/princesingh3087/daily_leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/princesingh3087/daily_leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/princesingh3087/daily_leetcode/tree/master/1552-magnetic-force-between-two-balls) |
+| [1833-maximum-ice-cream-bars](https://github.com/princesingh3087/daily_leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/princesingh3087/daily_leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Greedy
 |  |
@@ -273,6 +275,7 @@
 | [0410-split-array-largest-sum](https://github.com/princesingh3087/daily_leetcode/tree/master/0410-split-array-largest-sum) |
 | [0680-valid-palindrome-ii](https://github.com/princesingh3087/daily_leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0767-reorganize-string](https://github.com/princesingh3087/daily_leetcode/tree/master/0767-reorganize-string) |
+| [1833-maximum-ice-cream-bars](https://github.com/princesingh3087/daily_leetcode/tree/master/1833-maximum-ice-cream-bars) |
 ## Sliding Window
 |  |
 | ------- |
@@ -360,4 +363,8 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/princesingh3087/daily_leetcode/tree/master/0973-k-closest-points-to-origin) |
+## Counting Sort
+|  |
+| ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/princesingh3087/daily_leetcode/tree/master/1833-maximum-ice-cream-bars) |
 <!---LeetCode Topics End-->
